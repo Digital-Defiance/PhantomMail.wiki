@@ -8,30 +8,30 @@ Example settings file (password 1234)
 ```
 {
   "enc": {
-    "MailAccounts": {
-      "c": 2239383312,
-      "e": "EAAAAB\u002BLCAAAAAAAAgqqcw3mU2oOdP9ivfbePI19awAAAAD//wMAjHlmMRAAAAA=",
-      "i": "XtDs8uEUEQNY4bsYLqjkYA==",
-      "n": "MailAccounts",
-      "s": "kvo8FdsdcIF5F31PJQUiZw==",
-      "l": 0,
-      "t": "8AAAAB\u002BLCAAAAAAAAgqMjsEKgkAURX/FD5AhF6UtXIREhAmC0UaExvFCQ883Mb4J/PuMFm7jbA\u002BH08yTYFSFI4IR63hSJzC8Nep85DDC655wT9q2fmgWN5ZWVOUG0KSObPz8EgyVtnQwxgWWOFq9OLrBT0szT9TmSxwVgSR45IwgXtNih56sKTFf3ROccyDqujhqflu1t28tWPY8LrZfg7t/g6mBybZD2kOn6T7DBwAA//8DAOl2dYvwAAAA"
-    },
     "FileVersion": {
       "c": 463215423,
-      "e": "EAAAAB\u002BLCAAAAAAAAgq62bwozSwurnWdiPHr849r1AEAAAD//wMAZueE8xAAAAA=",
-      "i": "KPIjPpS9M9wUhuMd3YOcuw==",
+      "e": "EAAAAB\u002BLCAAAAAAAAgoKlu9u38ly7uWkDb0R85TvxQEAAAD//wMAaACOthAAAAA=",
+      "i": "quo71jl3khm4tCXkZB1D1Q==",
       "n": "FileVersion",
-      "s": "kvo8FdsdcIF5F31PJQUiZw==",
+      "s": "4VX5kpZIfAlWVS0zGcxlzw==",
       "l": 4,
       "t": "7QAAAB\u002BLCAAAAAAAAgq0jEEKwjAUBa\u002BSA4SgC01ddGMREV0UKm5KwSS\u002BRTBN4OdHyO2t6BVkVg/mzVAzY1ZdCgGOfYpZHRFB3qnTIZYZZGzAfT2Ow9fcV4YUv9GTfxnGcidcvJXiBspLpN2q1QcpuhK4ENqIwmSCFH2xwbsz6jU9EVvt4JrNQ1sYrXcNpumP8TcAAAD//wMARpcnNu0AAAA="
+    },
+    "MailAccounts": {
+      "c": 2239383312,
+      "e": "EAAAAB\u002BLCAAAAAAAAgq6Y6VomqMvfnHL\u002BZCvS/PawgAAAAD//wMAyVWVaBAAAAA=",
+      "i": "n9MCm\u002BU1ifTUEKkJV\u002BhwKg==",
+      "n": "MailAccounts",
+      "s": "wEgibZQ1K6P8hfn\u002Bw9I6Tg==",
+      "l": 0,
+      "t": "8AAAAB\u002BLCAAAAAAAAgqMjsEKgkAURX/FD5AhF6UtXIREhAmC0UaExvFCQ883Mb4J/PuMFm7jbA\u002BH08yTYFSFI4IR63hSJzC8Nep85DDC655wT9q2fmgWN5ZWVOUG0KSObPz8EgyVtnQwxgWWOFq9OLrBT0szT9TmSxwVgSR45IwgXtNih56sKTFf3ROccyDqujhqflu1t28tWPY8LrZfg7t/g6mBybZD2kOn6T7DBwAA//8DAOl2dYvwAAAA"
     }
   },
   "settings": {
-    "ErrorColor": "red",
     "DotColor": "grey",
+    "SuccessColor": "green",
     "ProgressStringColor": "white",
-    "SuccessColor": "green"
+    "ErrorColor": "red"
   }
 }
 ```

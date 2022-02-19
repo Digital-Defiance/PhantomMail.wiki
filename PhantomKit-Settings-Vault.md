@@ -9,3 +9,6 @@ Example settings file (password 1234)
 $ cat ~/.phantom-mail/settings.json
 {"e":{"MailAccounts":{"c":2239383312,"e":"EAAAAB\u002BLCAAAAAAAAgpq0DLdl7LKOvmdW2Tl3rUx\u002BQAAAAD//wMAGeAOexAAAAA=","i":"/PoY3mwLvBiPHs1kKuULCw==","n":"MailAccounts","s":"j48BIOEYkw7XvUhZbvYx2Q==","l":0,"t":"8AAAAB\u002BLCAAAAAAAAgqMjsEKgkAURX/FD5AhF6UtXIREhAmC0UaExvFCQ883Mb4J/PuMFm7jbA\u002BH08yTYFSFI4IR63hSJzC8Nep85DDC655wT9q2fmgWN5ZWVOUG0KSObPz8EgyVtnQwxgWWOFq9OLrBT0szT9TmSxwVgSR45IwgXtNih56sKTFf3ROccyDqujhqflu1t28tWPY8LrZfg7t/g6mBybZD2kOn6T7DBwAA//8DAOl2dYvwAAAA"},"FileVersion":{"c":463215423,"e":"EAAAAB\u002BLCAAAAAAAAgrqsoh0tuOrvMnkKbLj5arQDAAAAAD//wMAv40sAxAAAAA=","i":"ICGLH/1BCW5aRl31s/gtYQ==","n":"FileVersion","s":"j48BIOEYkw7XvUhZbvYx2Q==","l":4,"t":"7QAAAB\u002BLCAAAAAAAAgq0jEEKwjAUBa\u002BSA4SgC01ddGMREV0UKm5KwSS\u002BRTBN4OdHyO2t6BVkVg/mzVAzY1ZdCgGOfYpZHRFB3qnTIZYZZGzAfT2Ow9fcV4YUv9GTfxnGcidcvJXiBspLpN2q1QcpuhK4ENqIwmSCFH2xwbsz6jU9EVvt4JrNQ1sYrXcNpumP8TcAAAD//wMARpcnNu0AAAA="}},"s":{"ProgressStringColor":"white","ErrorColor":"red","DotColor":"grey","SuccessColor":"green"}}
 ```
+
+The latter portion of the file is the fully plaintext Settings, under the key "s" at the tail end.
+These JSON files are fully hand-editable, but are saved in minimized form for space. Feel free to save pretty printed.

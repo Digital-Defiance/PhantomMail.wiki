@@ -36,5 +36,5 @@ Example settings file (password 1234)
 }
 ```
 
-The latter portion of the file is the fully plaintext Settings, under the key "s" at the tail end.
+The latter portion of the file is the fully plaintext Settings, under the key "settings" at the tail end.
 These JSON files are fully hand-editable, but are saved in minimized form for space. Feel free to save pretty printed.

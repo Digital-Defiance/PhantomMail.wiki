@@ -1,0 +1,11 @@
+Welcome to the PhantomMail wiki!
+
+![image](https://user-images.githubusercontent.com/3766240/154818338-ec83e1a5-b4f2-467d-8962-e058129ac2c5.png)
+
+The JSON settings vault is encrypted entry by entry- all with the same password at the moment, but the capability exists to have different passwords on different setting keys.
+
+Example settings file (password 1234)
+```
+$ cat ~/.phantom-mail/settings.json
+{"e":{"MailAccounts":{"c":2239383312,"e":"EAAAAB\u002BLCAAAAAAAAgpq0DLdl7LKOvmdW2Tl3rUx\u002BQAAAAD//wMAGeAOexAAAAA=","i":"/PoY3mwLvBiPHs1kKuULCw==","n":"MailAccounts","s":"j48BIOEYkw7XvUhZbvYx2Q==","l":0,"t":"8AAAAB\u002BLCAAAAAAAAgqMjsEKgkAURX/FD5AhF6UtXIREhAmC0UaExvFCQ883Mb4J/PuMFm7jbA\u002BH08yTYFSFI4IR63hSJzC8Nep85DDC655wT9q2fmgWN5ZWVOUG0KSObPz8EgyVtnQwxgWWOFq9OLrBT0szT9TmSxwVgSR45IwgXtNih56sKTFf3ROccyDqujhqflu1t28tWPY8LrZfg7t/g6mBybZD2kOn6T7DBwAA//8DAOl2dYvwAAAA"},"FileVersion":{"c":463215423,"e":"EAAAAB\u002BLCAAAAAAAAgrqsoh0tuOrvMnkKbLj5arQDAAAAAD//wMAv40sAxAAAAA=","i":"ICGLH/1BCW5aRl31s/gtYQ==","n":"FileVersion","s":"j48BIOEYkw7XvUhZbvYx2Q==","l":4,"t":"7QAAAB\u002BLCAAAAAAAAgq0jEEKwjAUBa\u002BSA4SgC01ddGMREV0UKm5KwSS\u002BRTBN4OdHyO2t6BVkVg/mzVAzY1ZdCgGOfYpZHRFB3qnTIZYZZGzAfT2Ow9fcV4YUv9GTfxnGcidcvJXiBspLpN2q1QcpuhK4ENqIwmSCFH2xwbsz6jU9EVvt4JrNQ1sYrXcNpumP8TcAAAD//wMARpcnNu0AAAA="}},"s":{"ProgressStringColor":"white","ErrorColor":"red","DotColor":"grey","SuccessColor":"green"}}
+```

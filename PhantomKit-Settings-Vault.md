@@ -9,20 +9,19 @@ Example settings file (password 1234)
 {
   "enc": {
     "MailAccounts": {
-      "c": 2239383312,
-      "e": "EAAAAB\u002BLCAAAAAAAAgriySy3VTBknNwv/\u002B1IqZsGFwAAAP//AwACLYAMEAAAAA==",
-      "i": "rCnym6SYQUHIrcypOktchQ==",
-      "n": "MailAccounts",
-      "s": "YclBcru4viRsgGCn40kAYg==",
+      "c": 558161692,
+      "e": "EAAAAB\u002BLCAAAAAAAAgrKK/M/mfDXZt3J8yxmG09MOQsAAAD//wMAhR3rSBAAAAA=",
+      "i": "Yi7Cr9/pv7CwTYAP6hMDhw==",
+      "s": "j9zAHrMVej0feWPTAnY6Ig==",
       "l": 0,
       "t": "8AAAAB\u002BLCAAAAAAAAgqMjsEKgkAURX/FD5AhF6UtXIREhAmC0UaExvFCQ883Mb4J/PuMFm7jbA\u002BH08yTYFSFI4IR63hSJzC8Nep85DDC655wT9q2fmgWN5ZWVOUG0KSObPz8EgyVtnQwxgWWOFq9OLrBT0szT9TmSxwVgSR45IwgXtNih56sKTFf3ROccyDqujhqflu1t28tWPY8LrZfg7t/g6mBybZD2kOn6T7DBwAA//8DAOl2dYvwAAAA"
     }
   },
   "settings": {
+    "DotColor": "grey",
     "ErrorColor": "red",
     "ProgressStringColor": "white",
-    "SuccessColor": "green",
-    "DotColor": "grey"
+    "SuccessColor": "green"
   }
 }
 ```

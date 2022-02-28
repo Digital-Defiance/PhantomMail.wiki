@@ -1,7 +1,5 @@
 Welcome to the PhantomMail wiki!
 
-![image](https://user-images.githubusercontent.com/3766240/154818338-ec83e1a5-b4f2-467d-8962-e058129ac2c5.png)
-
 The JSON settings vault is encrypted entry by entry- all with the same password at the moment, but the capability exists to have different passwords on different setting keys.
 Entries are one of 3 things- EncryptedObjectSetting, EncryptableObjectSetting, or plain string.
 

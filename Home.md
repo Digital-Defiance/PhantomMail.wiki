@@ -5,9 +5,9 @@ Independently developed, simple CLI based email client.
 Built principally with
 - Terminal.Gui ([GitHub](https://github.com/migueldeicaza/gui.cs))
 - [MailKit](https://www.mimekit.net) ([GitHub](https://github.com/jstedfast/MailKit))
-- Microsft .NET Core Hosting and Logging Extensions
-- McMaster CommandLineUtils and Hosting.CommandLine extensions
-- Serilog and Hosting/Configuration extensions
+- Microsft .NET Core [Configuration](https://docs.microsoft.com/en-us/dotnet/core/extensions/configuration?tabs=command-line), [Hosting](https://docs.microsoft.com/en-us/dotnet/api/microsoft.extensions.hosting?view=dotnet-plat-ext-6.0) and [Logging](https://docs.microsoft.com/en-us/dotnet/core/extensions/logging?tabs=command-line) Extensions
+- [McMaster CommandLineUtils](https://natemcmaster.github.io/CommandLineUtils/docs/intro.html) and Hosting.CommandLine extensions
+- [Serilog](https://serilog.net/) and Hosting/Configuration extensions
 
 Not affiliated any other project, just using them.
 

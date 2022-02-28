@@ -3,20 +3,22 @@
 Independently developed, simple CLI based email client.
 
 Built principally with
+- Terminal.Gui ([GitHub](https://github.com/migueldeicaza/gui.cs))
 - [MailKit](https://www.mimekit.net) ([GitHub](https://github.com/jstedfast/MailKit))
-- Gui.cs ([GitHub](https://github.com/migueldeicaza/gui.cs))
-- [Spectre](https://spectreconsole.net/) ([GitHub](https://github.com/spectreconsole/spectre.console))
+- Microsft .NET Core Hosting and Logging Extensions
+- McMaster CommandLineUtils and Hosting.CommandLine extensions
+- Serilog and Hosting/Configuration extensions
 
 Not affiliated any other project, just using them.
 
 Still in pre-alpha.
 
-![image](https://user-images.githubusercontent.com/3766240/154818266-2796e91b-2240-4f48-95d3-9d37e76bfcc2.png)
+![image](https://user-images.githubusercontent.com/3766240/155912631-7904ef2c-e093-44a1-b4cb-9017721caf43.png)
 
-This will look very similar to Gui.cs's demo for the moment as I'm ripping it apart and learning... but it goes from the vault password prompting to the full screen menu, then disposes of the MailClient instance.
+Also supports light and dark mode as well as custom themes, which are saved in the json settings file.
 
-![image](https://user-images.githubusercontent.com/3766240/154871447-694f2613-e516-46b0-a832-ed6e9ec2700f.png)
-
+![image](https://user-images.githubusercontent.com/3766240/155912757-fe47c4ed-0be1-4692-8884-54f992208657.png)
+![image](https://user-images.githubusercontent.com/3766240/155912673-cee89d26-c4b0-4d33-860d-5de63de9b02a.png)
 
 ## Bonus - PhantomKit
 - Library that makes encrypted json based settings vaults simple to use.

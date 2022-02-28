@@ -14,6 +14,7 @@ Not affiliated any other project, just using them.
 Still in pre-alpha.
 
 ![image](https://user-images.githubusercontent.com/3766240/155912631-7904ef2c-e093-44a1-b4cb-9017721caf43.png)
+![image](https://user-images.githubusercontent.com/3766240/156009196-c6164cdf-6de8-4704-85a5-1d0756f22365.png)
 
 Also supports light and dark mode as well as custom themes, which are saved in the json settings file.
 

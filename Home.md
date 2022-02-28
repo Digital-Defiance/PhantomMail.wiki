@@ -17,8 +17,7 @@ Still in pre-alpha.
 
 Also supports light and dark mode as well as custom themes, which are saved in the json settings file.
 
-![image](https://user-images.githubusercontent.com/3766240/155912757-fe47c4ed-0be1-4692-8884-54f992208657.png)
-![image](https://user-images.githubusercontent.com/3766240/155912673-cee89d26-c4b0-4d33-860d-5de63de9b02a.png)
+![image](https://user-images.githubusercontent.com/3766240/155921071-7648cb86-1dad-4ec9-b4fa-ca0d39a2a1af.png)
 
 ## Bonus - PhantomKit
 - Library that makes encrypted json based settings vaults simple to use.
